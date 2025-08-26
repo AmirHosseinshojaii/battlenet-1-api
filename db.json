@@ -1,0 +1,82 @@
+[
+            {
+            "id": 1,
+            "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt8251b00af5c9b40a/66bfcb5b7e3fe282ad56f73c/WOW_11.0_TWW_LaunchBanners-Destruction_Launcher_FranchisePhoenix_1920x1080_JL01b.png?imwidth=332&imdensity=1.25",
+            "gameName": " World of Warcraft ",
+            "gameTittle": "World of Warcraft®: The War Within™",
+            "desc": "Now live! Get a Level 70 Boost included in all editions and get back in the fight.",
+            "price": "From $49.99"
+        },
+        {
+            "id": 2,
+            "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt6de29b9f5831600b/66568f92b468e237b6be828e/DIA_DIV_X1_BNET_PRE_PURCHASE_static_browsing_card_combo_1920x1080.png?imwidth=332&imdensity=1.25",
+            "gameName": "Diablo IV",
+            "gameTittle": "Diablo® IV Expansion Bundle",
+            "desc": "Action RPG",
+            "price": "$69.99"
+        },
+        {
+            "id": 3,
+            "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltdfd26d2c32d19428/6657ade2a18b1660eed4ca63/-Bnet_Game-Card_Product_browsing-EN-960x540_(6).jpg?imwidth=332&imdensity=1.25",
+            "gameName": " Call of Duty Black Ops 6 ",
+            "gameTittle": "Call of Duty®: Black Ops 6 - Vault Edition",
+            "desc": "Unleash the Arsenal. Ignite the Action in Season 05!",
+            "price": "$99.99"
+        },
+        {
+            "id": 4,
+            "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt0ced0055fdb863a2/685302ee966b3f138b730f1b/OW2_S17_Launch_BNET_Shop_ProductBrowsingCard_1920x1080.png?imwidth=332&imdensity=1.25",
+            "gameName": " Overwatch 2 ",
+            "gameTittle": " Overwatch® 2 ",
+            "desc": "Team-Based Action Game",
+            "price": "Play For Free"
+        },
+        {
+            "id": 5,
+            "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt7c5dae643e3e98fa/686d4af81ad2ba805f3c35dc/HS_33p0_TLCOU_NowLive_Launcher_Gametab_Carousel_1920x1080_MMZ02.png?imwidth=332&imdensity=1.25",
+            "gameName": "Hearthstone",
+            "gameTittle": " Hearthstone®",
+            "desc": "Strategy Card Game",
+            "price": "Play For Free"
+        },
+        {
+            "id": 6,
+            "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt476e411d696dfb08/67e603a1d66ebd1287f688e5/BO6_S3_WZ_X1-Garrison-App-1920x1080.png?imwidth=332&imdensity=1.25",
+            "gameName": "Call of Duty: Warzone",
+            "gameTittle": "Call of Duty®: Warzone",
+            "desc": "Free for everyone",
+            "price": "Play For Free"
+        },
+        {
+            "id": 7,
+            "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltd5baa2f3baef945d/621d51fc04503350d255bb74/Family_Page_Browsing_Card_Desktop_Mobile_960x540.png?imwidth=332&imdensity=1.25",
+            "gameName": "Diablo Immortal",
+            "gameTittle": "Diablo Immortal™",
+            "desc": "Action RPG",
+            "price": "Play For Free" 
+        },
+        {
+            "id": 8,
+            "image" : "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltdc3386232e72f844/61255751c8e665143d536841/21974-168304.png?imwidth=332&imdensity=1.25",
+            "gameName": "Diablo II: Resurrected",
+            "gameTittle": "Diablo II: Resurrected™",
+            "desc": "Evil is Resurrected",
+            "price": "$39.99"
+        },
+        {
+            "id": 9,
+            "image" : "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt1953c897e611639b/67325d79d32591b8409e778b/Feature1_Reforged_20_Patch.png?imwidth=332&imdensity=1.25",
+            "gameName": " Warcraft III ",
+            "gameTittle": "Warcraft® III: Reforged",
+            "desc": "A major new update is live with graphical improvements, improved functionality, UI features, and more!",
+            "price": "$29.99"
+        },
+        {
+            "id": 10,
+            "image" : "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt4b6d6857f147a6de/61254804841f180993fedb61/6885-32192.png?imwidth=332&imdensity=1.25",
+            "gameName": " StarCraft II ",
+            "gameTittle": "StarCraft® II: Campaign Collection",
+            "desc": "Real-time Strategy",
+            "price": "$39.99"
+        }
+]
